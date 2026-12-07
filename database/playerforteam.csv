@@ -94,8 +94,8 @@ André Ferreira,Goalkeeper,Moreirense,1179
 Alfonso Herrero,Goalkeeper,Málaga,1375
 G. Crettaz,Goalkeeper,NEC,1193
 R. Bellucci Marin,Goalkeeper,Nacional,1264
-Vanja Milinković-Savić,Goalkeeper,Napoli,672
 Alex Meret,Goalkeeper,Napoli,684
+Vanja Milinković-Savić,Goalkeeper,Napoli,672
 L. Horníček,Goalkeeper,Newcastle United,1387
 Y. Diouf,Goalkeeper,Nice,1280
 M. Sels,Goalkeeper,Nottingham Forest,1377
@@ -251,12 +251,12 @@ J. Lerma,Centre-back,Crystal Palace,462
 A. Disasi,Centre-back,Crystal Palace,744
 C. Richards,Centre-back,Crystal Palace,1379
 J. Canvot,Centre-back,Crystal Palace,1002
-V. Koski,Centre-back,Deportivo Alavés,1388
 N. Valentini,Centre-back,Deportivo Alavés,623
+V. Koski,Centre-back,Deportivo Alavés,1388
 Jonny Otto,Centre-back,Deportivo Alavés,1122
 N. Tenaglia,Centre-back,Deportivo Alavés,1430
-J. Giménez,Centre-back,Deportivo La Coruña,1130
 B. Ede,Centre-back,Deportivo La Coruña,498
+J. Giménez,Centre-back,Deportivo La Coruña,1130
 Miguel Loureiro,Centre-back,Deportivo La Coruña,805
 L. Noubi,Centre-back,Deportivo La Coruña,584
 L. Brassier,Centre-back,Eintracht Frankfurt,1060
@@ -387,28 +387,28 @@ K. De Winter,Centre-back,Milan,1330
 S. Pavlović,Centre-back,Milan,1001
 S. Sané,Centre-back,Monaco,1264
 E. Dier,Centre-back,Monaco,1092
-Eddy Kouadio,Centre-back,Monza,1054
-A. Carboni,Centre-back,Monza,966
 L. Lucchesi,Centre-back,Monza,940
+Eddy Kouadio,Centre-back,Monza,1054
 S. Goglichidze,Centre-back,Monza,662
+A. Carboni,Centre-back,Monza,966
+Maracás,Centre-back,Moreirense,659
 Gilberto Batista,Centre-back,Moreirense,1179
 Kevyn Monteiro,Centre-back,Moreirense,544
-Maracás,Centre-back,Moreirense,659
-Ángel Recio,Centre-back,Málaga,1178
 Einar Galilea,Centre-back,Málaga,771
-Gabriel Brás,Centre-back,NEC,476
-A. Kaplan,Centre-back,NEC,650
+Ángel Recio,Centre-back,Málaga,1178
 D. Fonville,Centre-back,NEC,778
+Gabriel Brás,Centre-back,NEC,476
 T. Storm,Centre-back,NEC,915
-Matheus Dias,Centre-back,Nacional,1033
-Léo Santos,Centre-back,Nacional,440
-Chico Gonçalves,Centre-back,Nacional,870
+A. Kaplan,Centre-back,NEC,650
 Zé Vitor,Centre-back,Nacional,1216
-Rafa Marín,Centre-back,Napoli,1016
-A. Rrahmani,Centre-back,Napoli,1165
+Chico Gonçalves,Centre-back,Nacional,870
+Léo Santos,Centre-back,Nacional,440
+Matheus Dias,Centre-back,Nacional,1033
 Sam Beukema,Centre-back,Napoli,509
-M. Thiaw,Centre-back,Newcastle United,1177
+A. Rrahmani,Centre-back,Napoli,1165
+Rafa Marín,Centre-back,Napoli,1016
 S. Botman,Centre-back,Newcastle United,695
+M. Thiaw,Centre-back,Newcastle United,1177
 D. Burn,Centre-back,Newcastle United,711
 X. Mandza Tsiendi,Centre-back,Nice,888
 A. Seidu,Centre-back,Nice,554
@@ -629,13 +629,13 @@ André Geraldes,Full-back,Casa Pia AC,1280
 Javi Rueda,Full-back,Celta de Vigo,936
 Javi Galán,Full-back,Celta de Vigo,752
 Sergio Carreira,Full-back,Celta de Vigo,969
+Pedro Neto,Full-back,Chelsea,1096
 J. Acheampong,Full-back,Chelsea,951
 M. Gusto,Full-back,Chelsea,456
 Pep Chavarría,Full-back,Chelsea,809
 J. Hato,Full-back,Chelsea,434
-Pedro Neto,Full-back,Chelsea,1096
-Kaiki,Full-back,Como,698
 Yan Couto,Full-back,Como,1135
+Kaiki,Full-back,Como,698
 Álex Valle,Full-back,Como,695
 M. van Ewijk,Full-back,Coventry City,1234
 J. Dasilva,Full-back,Coventry City,1111
@@ -1083,8 +1083,8 @@ J. Holsgrove,Midfielder,Estoril,696
 A. Tsoungui,Midfielder,Estoril,821
 João Carvalho,Midfielder,Estoril,993
 E. Doué,Midfielder,Estrela Amadora,770
-K. Höög Jansson,Midfielder,Estrela Amadora,444
 L. Zvonarek,Midfielder,Estrela Amadora,1186
+K. Höög Jansson,Midfielder,Estrela Amadora,444
 Santiago Serra,Midfielder,Estrela Amadora,661
 K. Dewsbury-Hall,Midfielder,Everton,1335
 J. Garner,Midfielder,Everton,1243
@@ -1340,14 +1340,14 @@ N. Seiwald,Midfielder,RB Leipzig,469
 Sergio Canales,Midfielder,Racing Santander,1195
 Iván Martín,Midfielder,Racing Santander,1147
 M. Prati,Midfielder,Racing Santander,961
-Unai López,Midfielder,Rayo Vallecano,1216
 Pedro Díaz,Midfielder,Rayo Vallecano,789
 G. Bouare Samake,Midfielder,Rayo Vallecano,471
 Isi Palazón,Midfielder,Rayo Vallecano,461
 Óscar Valentín,Midfielder,Rayo Vallecano,543
+Unai López,Midfielder,Rayo Vallecano,1216
+N. Deossa,Midfielder,Real Betis,668
 Pablo Fornals,Midfielder,Real Betis,1098
 Isco,Midfielder,Real Betis,906
-N. Deossa,Midfielder,Real Betis,668
 Marc Roca,Midfielder,Real Betis,1141
 F. Bernal,Midfielder,Real Betis,519
 J. Bellingham1,Midfielder,Real Madrid,1310
@@ -1445,40 +1445,40 @@ I. Gomis,Midfielder,Troyes,425
 D. Weidmann,Midfielder,Twente,1045
 Younes Taha,Midfielder,Twente,1069
 R. Zerrouki,Midfielder,Twente,1406
-J. Piotrowski,Midfielder,Udinese,449
 J. Ekkelenkamp,Midfielder,Udinese,1266
 J. Karlström,Midfielder,Udinese,1261
 L. Miller,Midfielder,Udinese,442
 Unai Gómez,Midfielder,Udinese,414
-G. Chakvetadze,Midfielder,Udinese,483
 N. Zaniolo,Midfielder,Udinese,654
-L. Burcu,Midfielder,Union Berlin,417
+J. Piotrowski,Midfielder,Udinese,449
+G. Chakvetadze,Midfielder,Udinese,483
 A. Schäfer,Midfielder,Union Berlin,939
+L. Burcu,Midfielder,Union Berlin,417
 R. Khedira,Midfielder,Union Berlin,977
 M. Aebischer,Midfielder,Union Berlin,1030
+D. van den Berg,Midfielder,Utrecht,729
 J. van Overeem,Midfielder,Utrecht,903
 D. de Wit,Midfielder,Utrecht,1303
-D. van den Berg,Midfielder,Utrecht,729
-Pepelu,Midfielder,Valencia,1384
+Mayol,Midfielder,Valencia,402
+F. Ugrinić,Midfielder,Valencia,804
 G. Rodríguez,Midfielder,Valencia,935
 Javi Guerra,Midfielder,Valencia,1328
-F. Ugrinić,Midfielder,Valencia,804
-Mayol,Midfielder,Valencia,402
-Kike Pérez,Midfielder,Venezia,1096
+Pepelu,Midfielder,Valencia,1384
 G. Busio,Midfielder,Venezia,585
+Kike Pérez,Midfielder,Venezia,1096
 S. Sohm,Midfielder,Venezia,932
 T. Bašić,Midfielder,Venezia,530
 P. Gueye,Midfielder,Villarreal,1173
 Alberto Moleiro,Midfielder,Villarreal,944
-Santi Comesaña,Midfielder,Villarreal,828
-Carlos,Midfielder,Villarreal,608
 N. Saliba,Midfielder,Villarreal,403
-Gonçalo Nogueira,Midfielder,Vitória Guimarães,930
-Beni,Midfielder,Vitória Guimarães,800
+Carlos,Midfielder,Villarreal,608
+Santi Comesaña,Midfielder,Villarreal,828
 Lohann Doucet,Midfielder,Vitória Guimarães,616
+Beni,Midfielder,Vitória Guimarães,800
+Gonçalo Nogueira,Midfielder,Vitória Guimarães,930
 Samu Silva,Midfielder,Vitória Guimarães,1120
-L. Reis,Midfielder,Werder Bremen,1092
 Y. Regeer,Midfielder,Werder Bremen,993
+L. Reis,Midfielder,Werder Bremen,1092
 Chuki,Midfielder,Werder Bremen,915
 K. Boogaard,Midfielder,Willem II,704
 C. Twigt,Midfielder,Willem II,1127
@@ -1486,8 +1486,8 @@ U. van Aalst,Midfielder,Willem II,1160
 T. Vilhena,Midfielder,Willem II,760
 D. van Mieghem,Winger,ADO Den Haag,746
 E. Rottier,Winger,ADO Den Haag,1229
-N. Thomas,Winger,ADO Den Haag,570
 J. Hawkins,Winger,ADO Den Haag,596
+N. Thomas,Winger,ADO Den Haag,570
 V. Byskov,Winger,AZ,413
 A. Oufkir,Winger,AZ,644
 C. Stengs,Winger,AZ,733
@@ -1513,17 +1513,17 @@ B. Saka,Winger,Arsenal,642
 C. Tzolis,Winger,Arsenal,643
 E. Eze,Winger,Arsenal,571
 E. Buendía,Winger,Aston Villa,851
-Alysson Edward,Winger,Aston Villa,638
 J. McGinn,Winger,Aston Villa,1150
+Alysson Edward,Winger,Aston Villa,638
 J. Manzambi,Winger,Aston Villa,786
-J. Rowe,Winger,Atalanta,654
 N. Zalewski,Winger,Atalanta,706
+J. Rowe,Winger,Atalanta,654
 E. Elmas,Winger,Atalanta,743
 C. De Ketelaere,Winger,Atalanta,1126
-Álex Berenguer,Winger,Athletic Club,1059
 Robert Navarro,Winger,Athletic Club,741
-Oihan Sancet,Winger,Athletic Club,818
 Nico Williams,Winger,Athletic Club,958
+Oihan Sancet,Winger,Athletic Club,818
+Álex Berenguer,Winger,Athletic Club,1059
 G. Simeone,Winger,Atlético Madrid,1321
 Álex Baena,Winger,Atlético Madrid,1124
 Anton Kade,Winger,Augsburg,710
@@ -1558,10 +1558,10 @@ Rayan,Winger,Bournemouth,1242
 J. Kluivert,Winger,Bournemouth,756
 M. Tavernier,Winger,Bournemouth,1211
 M. Damsgaard,Winger,Brentford,752
+Dango Ouattara,Winger,Brentford,851
 K. Schade,Winger,Brentford,1041
 J. Anthony,Winger,Brentford,852
 M. Jensen,Winger,Brentford,426
-Dango Ouattara,Winger,Brentford,851
 K. Doumbia,Winger,Brest,992
 Mama Baldé,Winger,Brest,575
 P. Mboup,Winger,Brest,959
@@ -1696,8 +1696,8 @@ T. Fernández,Winger,Levante,1005
 Roger Brugué,Winger,Levante,1209
 Victor García,Winger,Levante,593
 E. Bardeli,Winger,Levante,539
-E. Mbappé,Winger,Lille,770
 H. Haraldsson,Winger,Lille,1043
+E. Mbappé,Winger,Lille,770
 S. Diaoune,Winger,Lille,467
 D. Bakwa,Winger,Lille,522
 Victor Muñoz,Winger,Liverpool,732
@@ -1706,12 +1706,12 @@ B. Barcola,Winger,Liverpool,873
 Rio Ngumoha,Winger,Liverpool,461
 F. Wirtz,Winger,Liverpool,1224
 S. Faye,Winger,Lorient,421
-G. Bernardeau,Winger,Lorient,685
 J. Makengo,Winger,Lorient,1161
+G. Bernardeau,Winger,Lorient,685
 R. Cherki,Winger,Manchester City,638
-P. Foden,Winger,Manchester City,536
-A. Semenyo,Winger,Manchester City,707
 I. Ndiaye,Winger,Manchester City,1101
+A. Semenyo,Winger,Manchester City,707
+P. Foden,Winger,Manchester City,536
 J. Doku,Winger,Manchester City,704
 A. Diallo,Winger,Manchester United,493
 B. Mbeumo,Winger,Manchester United,1171

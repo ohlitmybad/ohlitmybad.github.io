@@ -905,8 +905,8 @@ https://datamb.football/A_Tahaui_Full-back_stats/
 https://datamb.football/C_Bischoff_Full-back_stats/
 https://datamb.football/K_Kers_Full-back_stats/
 https://datamb.football/W_Kokolo_Full-back_stats/
-https://datamb.football/M_Jensen_Full-back_stats/
 https://datamb.football/Wesley_Gasolina_Full-back_stats/
+https://datamb.football/M_Jensen_Full-back_stats/
 https://datamb.football/L_Spinazzola_Full-back_stats/
 https://datamb.football/G_Di_Lorenzo_Full-back_stats/
 https://datamb.football/Mathias_Olivera_Full-back_stats/
@@ -2052,9 +2052,9 @@ https://datamb.football/A_Blake_Winger_stats/
 https://datamb.football/_ngel_Alarcon_Winger_stats/
 https://datamb.football/M_Broholm_Winger_stats/
 https://datamb.football/Y_Cathline_Winger_stats/
-https://datamb.football/David_Otorbi_Winger_stats/
 https://datamb.football/Luis_Rioja_Winger_stats/
 https://datamb.football/Javi_Guerra_Winger_stats/
+https://datamb.football/David_Otorbi_Winger_stats/
 https://datamb.football/Ilias_Akhomach_Winger_stats/
 https://datamb.football/T_Buchanan_Winger_stats/
 https://datamb.football/N_Pepe_Winger_stats/
@@ -3231,8 +3231,8 @@ https://datamb.football/A_Tahaui_Full-back_stats/?lang=fr
 https://datamb.football/C_Bischoff_Full-back_stats/?lang=fr
 https://datamb.football/K_Kers_Full-back_stats/?lang=fr
 https://datamb.football/W_Kokolo_Full-back_stats/?lang=fr
-https://datamb.football/M_Jensen_Full-back_stats/?lang=fr
 https://datamb.football/Wesley_Gasolina_Full-back_stats/?lang=fr
+https://datamb.football/M_Jensen_Full-back_stats/?lang=fr
 https://datamb.football/L_Spinazzola_Full-back_stats/?lang=fr
 https://datamb.football/G_Di_Lorenzo_Full-back_stats/?lang=fr
 https://datamb.football/Mathias_Olivera_Full-back_stats/?lang=fr
@@ -4378,9 +4378,9 @@ https://datamb.football/A_Blake_Winger_stats/?lang=fr
 https://datamb.football/_ngel_Alarcon_Winger_stats/?lang=fr
 https://datamb.football/M_Broholm_Winger_stats/?lang=fr
 https://datamb.football/Y_Cathline_Winger_stats/?lang=fr
-https://datamb.football/David_Otorbi_Winger_stats/?lang=fr
 https://datamb.football/Luis_Rioja_Winger_stats/?lang=fr
 https://datamb.football/Javi_Guerra_Winger_stats/?lang=fr
+https://datamb.football/David_Otorbi_Winger_stats/?lang=fr
 https://datamb.football/Ilias_Akhomach_Winger_stats/?lang=fr
 https://datamb.football/T_Buchanan_Winger_stats/?lang=fr
 https://datamb.football/N_Pepe_Winger_stats/?lang=fr
@@ -5557,8 +5557,8 @@ https://datamb.football/A_Tahaui_Full-back_stats/?lang=es
 https://datamb.football/C_Bischoff_Full-back_stats/?lang=es
 https://datamb.football/K_Kers_Full-back_stats/?lang=es
 https://datamb.football/W_Kokolo_Full-back_stats/?lang=es
-https://datamb.football/M_Jensen_Full-back_stats/?lang=es
 https://datamb.football/Wesley_Gasolina_Full-back_stats/?lang=es
+https://datamb.football/M_Jensen_Full-back_stats/?lang=es
 https://datamb.football/L_Spinazzola_Full-back_stats/?lang=es
 https://datamb.football/G_Di_Lorenzo_Full-back_stats/?lang=es
 https://datamb.football/Mathias_Olivera_Full-back_stats/?lang=es
@@ -6704,9 +6704,9 @@ https://datamb.football/A_Blake_Winger_stats/?lang=es
 https://datamb.football/_ngel_Alarcon_Winger_stats/?lang=es
 https://datamb.football/M_Broholm_Winger_stats/?lang=es
 https://datamb.football/Y_Cathline_Winger_stats/?lang=es
-https://datamb.football/David_Otorbi_Winger_stats/?lang=es
 https://datamb.football/Luis_Rioja_Winger_stats/?lang=es
 https://datamb.football/Javi_Guerra_Winger_stats/?lang=es
+https://datamb.football/David_Otorbi_Winger_stats/?lang=es
 https://datamb.football/Ilias_Akhomach_Winger_stats/?lang=es
 https://datamb.football/T_Buchanan_Winger_stats/?lang=es
 https://datamb.football/N_Pepe_Winger_stats/?lang=es
@@ -7883,8 +7883,8 @@ https://datamb.football/A_Tahaui_Full-back_stats/?lang=tr
 https://datamb.football/C_Bischoff_Full-back_stats/?lang=tr
 https://datamb.football/K_Kers_Full-back_stats/?lang=tr
 https://datamb.football/W_Kokolo_Full-back_stats/?lang=tr
-https://datamb.football/M_Jensen_Full-back_stats/?lang=tr
 https://datamb.football/Wesley_Gasolina_Full-back_stats/?lang=tr
+https://datamb.football/M_Jensen_Full-back_stats/?lang=tr
 https://datamb.football/L_Spinazzola_Full-back_stats/?lang=tr
 https://datamb.football/G_Di_Lorenzo_Full-back_stats/?lang=tr
 https://datamb.football/Mathias_Olivera_Full-back_stats/?lang=tr
@@ -9030,9 +9030,9 @@ https://datamb.football/A_Blake_Winger_stats/?lang=tr
 https://datamb.football/_ngel_Alarcon_Winger_stats/?lang=tr
 https://datamb.football/M_Broholm_Winger_stats/?lang=tr
 https://datamb.football/Y_Cathline_Winger_stats/?lang=tr
-https://datamb.football/David_Otorbi_Winger_stats/?lang=tr
 https://datamb.football/Luis_Rioja_Winger_stats/?lang=tr
 https://datamb.football/Javi_Guerra_Winger_stats/?lang=tr
+https://datamb.football/David_Otorbi_Winger_stats/?lang=tr
 https://datamb.football/Ilias_Akhomach_Winger_stats/?lang=tr
 https://datamb.football/T_Buchanan_Winger_stats/?lang=tr
 https://datamb.football/N_Pepe_Winger_stats/?lang=tr
@@ -10209,8 +10209,8 @@ https://datamb.football/A_Tahaui_Full-back_stats/?lang=de
 https://datamb.football/C_Bischoff_Full-back_stats/?lang=de
 https://datamb.football/K_Kers_Full-back_stats/?lang=de
 https://datamb.football/W_Kokolo_Full-back_stats/?lang=de
-https://datamb.football/M_Jensen_Full-back_stats/?lang=de
 https://datamb.football/Wesley_Gasolina_Full-back_stats/?lang=de
+https://datamb.football/M_Jensen_Full-back_stats/?lang=de
 https://datamb.football/L_Spinazzola_Full-back_stats/?lang=de
 https://datamb.football/G_Di_Lorenzo_Full-back_stats/?lang=de
 https://datamb.football/Mathias_Olivera_Full-back_stats/?lang=de
@@ -11356,9 +11356,9 @@ https://datamb.football/A_Blake_Winger_stats/?lang=de
 https://datamb.football/_ngel_Alarcon_Winger_stats/?lang=de
 https://datamb.football/M_Broholm_Winger_stats/?lang=de
 https://datamb.football/Y_Cathline_Winger_stats/?lang=de
-https://datamb.football/David_Otorbi_Winger_stats/?lang=de
 https://datamb.football/Luis_Rioja_Winger_stats/?lang=de
 https://datamb.football/Javi_Guerra_Winger_stats/?lang=de
+https://datamb.football/David_Otorbi_Winger_stats/?lang=de
 https://datamb.football/Ilias_Akhomach_Winger_stats/?lang=de
 https://datamb.football/T_Buchanan_Winger_stats/?lang=de
 https://datamb.football/N_Pepe_Winger_stats/?lang=de
@@ -12535,8 +12535,8 @@ https://datamb.football/A_Tahaui_Full-back_stats/?lang=it
 https://datamb.football/C_Bischoff_Full-back_stats/?lang=it
 https://datamb.football/K_Kers_Full-back_stats/?lang=it
 https://datamb.football/W_Kokolo_Full-back_stats/?lang=it
-https://datamb.football/M_Jensen_Full-back_stats/?lang=it
 https://datamb.football/Wesley_Gasolina_Full-back_stats/?lang=it
+https://datamb.football/M_Jensen_Full-back_stats/?lang=it
 https://datamb.football/L_Spinazzola_Full-back_stats/?lang=it
 https://datamb.football/G_Di_Lorenzo_Full-back_stats/?lang=it
 https://datamb.football/Mathias_Olivera_Full-back_stats/?lang=it
@@ -13682,9 +13682,9 @@ https://datamb.football/A_Blake_Winger_stats/?lang=it
 https://datamb.football/_ngel_Alarcon_Winger_stats/?lang=it
 https://datamb.football/M_Broholm_Winger_stats/?lang=it
 https://datamb.football/Y_Cathline_Winger_stats/?lang=it
-https://datamb.football/David_Otorbi_Winger_stats/?lang=it
 https://datamb.football/Luis_Rioja_Winger_stats/?lang=it
 https://datamb.football/Javi_Guerra_Winger_stats/?lang=it
+https://datamb.football/David_Otorbi_Winger_stats/?lang=it
 https://datamb.football/Ilias_Akhomach_Winger_stats/?lang=it
 https://datamb.football/T_Buchanan_Winger_stats/?lang=it
 https://datamb.football/N_Pepe_Winger_stats/?lang=it
@@ -14861,8 +14861,8 @@ https://datamb.football/A_Tahaui_Full-back_stats/?lang=pt
 https://datamb.football/C_Bischoff_Full-back_stats/?lang=pt
 https://datamb.football/K_Kers_Full-back_stats/?lang=pt
 https://datamb.football/W_Kokolo_Full-back_stats/?lang=pt
-https://datamb.football/M_Jensen_Full-back_stats/?lang=pt
 https://datamb.football/Wesley_Gasolina_Full-back_stats/?lang=pt
+https://datamb.football/M_Jensen_Full-back_stats/?lang=pt
 https://datamb.football/L_Spinazzola_Full-back_stats/?lang=pt
 https://datamb.football/G_Di_Lorenzo_Full-back_stats/?lang=pt
 https://datamb.football/Mathias_Olivera_Full-back_stats/?lang=pt
@@ -16008,9 +16008,9 @@ https://datamb.football/A_Blake_Winger_stats/?lang=pt
 https://datamb.football/_ngel_Alarcon_Winger_stats/?lang=pt
 https://datamb.football/M_Broholm_Winger_stats/?lang=pt
 https://datamb.football/Y_Cathline_Winger_stats/?lang=pt
-https://datamb.football/David_Otorbi_Winger_stats/?lang=pt
 https://datamb.football/Luis_Rioja_Winger_stats/?lang=pt
 https://datamb.football/Javi_Guerra_Winger_stats/?lang=pt
+https://datamb.football/David_Otorbi_Winger_stats/?lang=pt
 https://datamb.football/Ilias_Akhomach_Winger_stats/?lang=pt
 https://datamb.football/T_Buchanan_Winger_stats/?lang=pt
 https://datamb.football/N_Pepe_Winger_stats/?lang=pt
@@ -17187,8 +17187,8 @@ https://datamb.football/A_Tahaui_Full-back_stats/?lang=id
 https://datamb.football/C_Bischoff_Full-back_stats/?lang=id
 https://datamb.football/K_Kers_Full-back_stats/?lang=id
 https://datamb.football/W_Kokolo_Full-back_stats/?lang=id
-https://datamb.football/M_Jensen_Full-back_stats/?lang=id
 https://datamb.football/Wesley_Gasolina_Full-back_stats/?lang=id
+https://datamb.football/M_Jensen_Full-back_stats/?lang=id
 https://datamb.football/L_Spinazzola_Full-back_stats/?lang=id
 https://datamb.football/G_Di_Lorenzo_Full-back_stats/?lang=id
 https://datamb.football/Mathias_Olivera_Full-back_stats/?lang=id
@@ -18334,9 +18334,9 @@ https://datamb.football/A_Blake_Winger_stats/?lang=id
 https://datamb.football/_ngel_Alarcon_Winger_stats/?lang=id
 https://datamb.football/M_Broholm_Winger_stats/?lang=id
 https://datamb.football/Y_Cathline_Winger_stats/?lang=id
-https://datamb.football/David_Otorbi_Winger_stats/?lang=id
 https://datamb.football/Luis_Rioja_Winger_stats/?lang=id
 https://datamb.football/Javi_Guerra_Winger_stats/?lang=id
+https://datamb.football/David_Otorbi_Winger_stats/?lang=id
 https://datamb.football/Ilias_Akhomach_Winger_stats/?lang=id
 https://datamb.football/T_Buchanan_Winger_stats/?lang=id
 https://datamb.football/N_Pepe_Winger_stats/?lang=id
